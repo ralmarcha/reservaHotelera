@@ -1,0 +1,74 @@
+2025-10-18 12:01:36 - Starting ReviewsApplication using Java 17.0.16 with PID 15980 (C:\Users\ralma\OneDrive\Desktop\foc\proyecto\reviews\target\classes started by ralma in C:\Users\ralma\OneDrive\Desktop\foc\proyecto\reviews)
+2025-10-18 12:01:36 - No active profile set, falling back to 1 default profile: "default"
+2025-10-18 12:01:37 - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-10-18 12:01:37 - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-10-18 12:01:38 - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-10-18 12:01:38 - Finished Spring Data repository scanning in 21 ms. Found 0 JPA repository interfaces.
+2025-10-18 12:01:39 - Tomcat initialized with port 8081 (http)
+2025-10-18 12:01:39 - Initializing ProtocolHandler ["http-nio-8081"]
+2025-10-18 12:01:39 - Starting service [Tomcat]
+2025-10-18 12:01:39 - Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025-10-18 12:01:39 - Initializing Spring embedded WebApplicationContext
+2025-10-18 12:01:39 - Root WebApplicationContext: initialization completed in 2276 ms
+2025-10-18 12:01:39 - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-10-18 12:01:39 - HHH000412: Hibernate ORM core version 6.6.29.Final
+2025-10-18 12:01:39 - HHH000026: Second-level cache disabled
+2025-10-18 12:01:40 - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-10-18 12:01:40 - HikariPool-1 - Starting...
+2025-10-18 12:01:40 - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@6aed1182
+2025-10-18 12:01:40 - HikariPool-1 - Start completed.
+2025-10-18 12:01:41 - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0.43
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-10-18 12:01:41 - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-10-18 12:01:41 - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-10-18 12:01:41 - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-10-18 12:01:42 - LiveReload server is running on port 35729
+2025-10-18 12:01:42 - Starting ProtocolHandler ["http-nio-8081"]
+2025-10-18 12:01:42 - Tomcat started on port 8081 (http) with context path '/'
+2025-10-18 12:01:42 - Started ReviewsApplication in 6.299 seconds (process running for 7.042)
+2025-10-18 12:15:53 - Starting ReviewsApplication using Java 17.0.16 with PID 2772 (C:\Users\ralma\OneDrive\Desktop\foc\proyecto\reviews\target\classes started by ralma in C:\Users\ralma\OneDrive\Desktop\foc\proyecto\reviews)
+2025-10-18 12:15:53 - No active profile set, falling back to 1 default profile: "default"
+2025-10-18 12:15:53 - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-10-18 12:15:53 - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-10-18 12:15:54 - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-10-18 12:15:54 - Finished Spring Data repository scanning in 100 ms. Found 1 JPA repository interface.
+2025-10-18 12:15:55 - Tomcat initialized with port 8081 (http)
+2025-10-18 12:15:55 - Initializing ProtocolHandler ["http-nio-8081"]
+2025-10-18 12:15:56 - Starting service [Tomcat]
+2025-10-18 12:15:56 - Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025-10-18 12:15:56 - Initializing Spring embedded WebApplicationContext
+2025-10-18 12:15:56 - Root WebApplicationContext: initialization completed in 2541 ms
+2025-10-18 12:15:56 - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-10-18 12:15:56 - HHH000412: Hibernate ORM core version 6.6.29.Final
+2025-10-18 12:15:56 - HHH000026: Second-level cache disabled
+2025-10-18 12:15:57 - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-10-18 12:15:57 - HikariPool-1 - Starting...
+2025-10-18 12:15:57 - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@58299445
+2025-10-18 12:15:57 - HikariPool-1 - Start completed.
+2025-10-18 12:15:57 - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0.43
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-10-18 12:15:58 - HHH000182: No default (no-argument) constructor for class: com.hotelsbook.reviews.entity.ReviewEntity (class must be instantiated by Interceptor)
+2025-10-18 12:15:58 - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-10-18 12:15:59 - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-10-18 12:15:59 - Hibernate is in classpath; If applicable, HQL parser will be used.
+2025-10-18 12:15:59 - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-10-18 12:16:00 - LiveReload server is running on port 35729
+2025-10-18 12:16:00 - Starting ProtocolHandler ["http-nio-8081"]
+2025-10-18 12:16:00 - Tomcat started on port 8081 (http) with context path '/'
+2025-10-18 12:16:00 - Started ReviewsApplication in 8.153 seconds (process running for 8.993)
+2025-10-18 12:17:43 - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-10-18 12:17:43 - Initializing Servlet 'dispatcherServlet'
+2025-10-18 12:17:43 - Completed initialization in 4 ms
+2025-10-18 12:17:43 - 1,2,3
